@@ -187,7 +187,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <a href="#shelf-musk" class="font-label text-label-md uppercase text-ivory-white hover:text-champagne-gold transition-colors duration-state-change">Musk Collection</a>
           <a href="#heritage" class="font-label text-label-md uppercase text-ivory-white hover:text-champagne-gold transition-colors duration-state-change">Heritage Collection</a>
           <a href="#heritage" class="font-label text-label-md uppercase text-ivory-white hover:text-champagne-gold transition-colors duration-state-change">About Us</a>
-          <a href="#contact" class="font-label text-label-md uppercase text-ivory-white hover:text-champagne-gold transition-colors duration-state-change">Contact</a>
+          <a href="#contact" class="font-label text-label-md uppercase text-ivory-white hover:text-champagne-gold transition-colors duration-state-change">Contact Us</a>
         </nav>
 
         <!-- Utility Icons -->
@@ -1146,6 +1146,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <p data-design-text-token="body-md" class="font-body text-body-md text-muted-ivory max-w-prose text-pretty">
               MOHAMMEDI brings together our own small-batch hydro-distilled attars and a curated selection of distinguished regional houses. Each alcohol-free oil is chosen for Majlis gatherings, festive occasions, and quiet daily ritual.
             </p>
+<p class="font-body text-body-md text-muted-ivory max-w-prose text-pretty">
+              At MOHAMMEDI, fragrance is more than a finishing touch — it is a personal expression of memory, culture, and character. Our collection brings together traditional attars, treasured perfume oils, and carefully selected fragrance houses for those who appreciate timeless scent.
+            </p>
+<p class="font-body text-body-md text-muted-ivory max-w-prose text-pretty">
+              From the warmth of oud to the softness of musk, every collection is presented with care, inviting you to discover a fragrance that feels distinctly yours.
+            </p>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm border-t border-outline">
               <div>
                 <h3 class="font-headline text-headline-sm text-soft-gold">Own-Brand Creations</h3>
@@ -1173,17 +1179,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </p>
         </div>
         <div class="flex flex-col gap-gutter-xs">
-          <h3 class="font-label text-label-md uppercase text-champagne-gold mb-1">Collections</h3>
+          <h3 class="font-label text-label-md uppercase text-champagne-gold mb-1">Explore</h3>
+<a class="font-body text-body-sm text-muted-ivory hover:text-ivory-white" href="#heritage">About Us</a>
+<a class="font-body text-body-sm text-muted-ivory hover:text-ivory-white" href="#contact">Contact Us</a>
           <a href="#library" class="font-body text-body-sm text-muted-ivory hover:text-ivory-white">Pure Attars</a>
           <a href="#catalogue" class="font-body text-body-sm text-muted-ivory hover:text-ivory-white">Eau de Parfum</a>
           <a href="#shelf-oud" class="font-body text-body-sm text-muted-ivory hover:text-ivory-white">Oud Collection</a>
           <a href="#shelf-musk" class="font-body text-body-sm text-muted-ivory hover:text-ivory-white">Musk Collection</a>
         </div>
         <div class="flex flex-col gap-gutter-xs">
-          <h3 class="font-label text-label-md uppercase text-champagne-gold mb-1">The Boutique</h3>
-          <p class="font-body text-body-sm text-muted-ivory">Bhendi Bazaar Heritage Quarter, Mumbai</p>
-          <p class="font-body text-body-sm text-muted-ivory">concierge@mohammediperfumes.in</p>
-          <p class="font-body text-body-sm text-soft-gold tabular-nums">+91 22 4890 1432</p>
+          <h3 class="font-label text-label-md uppercase text-champagne-gold mb-1">Contact Us</h3>
+          <p class="font-body text-body-sm text-muted-ivory">For product enquiries, orders, and fragrance assistance, connect with our team.</p>
+          <a class="font-body text-body-md text-soft-gold tabular-nums hover:text-ivory-white" href="tel:+919766326253">+91 97663 26253</a>
+          <a class="inline-flex items-center justify-center mt-2 px-4 py-3 rounded-sm border border-champagne-gold text-champagne-gold font-label text-label-sm uppercase tracking-wider hover:bg-champagne-gold hover:text-deep-navy transition-colors" href="https://wa.me/919766326253?text=Hello%20MOHAMMEDI%2C%20I%20would%20like%20to%20know%20more%20about%20your%20fragrances." target="_blank" rel="noopener">Chat on WhatsApp</a>
         </div>
       </div>
       <div class="max-w-7xl mx-auto px-page-margin pt-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
@@ -1226,7 +1234,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <span class="font-label text-label-lg uppercase text-muted-ivory">Subtotal</span>
           <span id="bag-subtotal" class="font-title text-headline-sm text-ivory-white tabular-nums">₹4,100</span>
         </div>
-        <button type="button" onclick="window.location.href='../checkout/Checkout.html'" class="w-full bg-accent text-on-accent py-3 rounded-sm font-label text-label-lg uppercase tracking-widest hover:bg-accent-soft transition-colors duration-state-change">
+        <button type="button" onclick="window.location.href='checkout/Checkout.html'" class="w-full bg-accent text-on-accent py-3 rounded-sm font-label text-label-lg uppercase tracking-widest hover:bg-accent-soft transition-colors duration-state-change">
           Proceed to Checkout
         </button>
       </div>
@@ -1430,5 +1438,80 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       document.addEventListener('DOMContentLoaded', renderBag);
   </script>
 
+
+
+<style>
+  main img, #heritage img{cursor:zoom-in}.mohammedi-lightbox{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(2,8,18,.94);backdrop-filter:blur(8px)}
+  .mohammedi-lightbox.is-open{display:flex}
+  .mohammedi-lightbox img{max-width:min(88vw,1000px);max-height:82vh;width:auto;height:auto;object-fit:contain;border:1px solid #C8A76A;box-shadow:0 24px 80px rgba(0,0,0,.55);cursor:default}
+  .mohammedi-lightbox button{position:absolute;display:grid;place-items:center;width:44px;height:44px;border:1px solid #C8A76A;border-radius:50%;background:#07172D;color:#E6D2A7;font-size:26px;line-height:1;cursor:pointer}
+  .mohammedi-lightbox .ml-close{top:22px;right:22px}.mohammedi-lightbox .ml-prev{left:22px}.mohammedi-lightbox .ml-next{right:22px}
+  .mohammedi-lightbox .ml-counter{position:absolute;bottom:20px;color:#E6D2A7;font:13px sans-serif;letter-spacing:.12em}
+  body.ml-locked{overflow:hidden}
+  @media(max-width:640px){.mohammedi-lightbox{padding:12px}.mohammedi-lightbox img{max-width:94vw;max-height:76vh}.mohammedi-lightbox .ml-prev{left:8px}.mohammedi-lightbox .ml-next{right:8px}}
+</style>
+<div class="mohammedi-lightbox" id="mohammedi-lightbox" aria-hidden="true" role="dialog" aria-label="Product image viewer">
+  <button class="ml-close" type="button" aria-label="Close image viewer">×</button>
+  <button class="ml-prev" type="button" aria-label="Previous image">‹</button>
+  <img id="mohammedi-lightbox-image" alt="MOHAMMEDI product preview">
+  <button class="ml-next" type="button" aria-label="Next image">›</button>
+  <div class="ml-counter" id="mohammedi-lightbox-counter"></div>
+</div>
+<script>
+(function(){
+  const modal=document.getElementById('mohammedi-lightbox');
+  if(!modal) return;
+  const preview=document.getElementById('mohammedi-lightbox-image');
+  const counter=document.getElementById('mohammedi-lightbox-counter');
+  const closeBtn=modal.querySelector('.ml-close');
+  const prevBtn=modal.querySelector('.ml-prev');
+  const nextBtn=modal.querySelector('.ml-next');
+  let images=[], active=0;
+  function collectImages(){
+    images=Array.from(document.querySelectorAll('main img, #heritage img'))
+      .filter(img=>img.src && img.getAttribute('src') && !img.closest('#mohammedi-lightbox'));
+  }
+  function show(index){
+    if(!images.length) collectImages();
+    active=(index+images.length)%images.length;
+    const img=images[active];
+    preview.src=img.currentSrc||img.src;
+    preview.alt=img.alt||'MOHAMMEDI fragrance product';
+    counter.textContent=(active+1)+' / '+images.length;
+  }
+  function open(img){
+    collectImages();
+    active=images.indexOf(img);
+    if(active<0) return;
+    show(active);
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden','false');
+    document.body.classList.add('ml-locked');
+    closeBtn.focus();
+  }
+  function close(){
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden','true');
+    document.body.classList.remove('ml-locked');
+    preview.removeAttribute('src');
+  }
+  document.addEventListener('click',function(e){
+    const img=e.target.closest('main img, #heritage img');
+    if(!img || e.target.closest('#mohammedi-lightbox')) return;
+    if(typeof editMode!=='undefined' && editMode) return;
+    e.preventDefault(); open(img);
+  });
+  closeBtn.addEventListener('click',close);
+  prevBtn.addEventListener('click',()=>show(active-1));
+  nextBtn.addEventListener('click',()=>show(active+1));
+  modal.addEventListener('click',e=>{if(e.target===modal)close()});
+  document.addEventListener('keydown',e=>{
+    if(!modal.classList.contains('is-open'))return;
+    if(e.key==='Escape')close();
+    if(e.key==='ArrowLeft')show(active-1);
+    if(e.key==='ArrowRight')show(active+1);
+  });
+})();
+</script>
 
 </body></html>
