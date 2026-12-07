@@ -1,0 +1,454 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout &amp; Gift Presentation — MOHAMMEDI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#041021',
+        'primary-navy': '#07172D',
+        'secondary-navy': '#102746',
+        'champagne-gold': '#C8A76A',
+        'soft-gold': '#E6D2A7',
+        'warm-ivory': '#F5F0E6',
+        'ivory-white': '#FFFDF8',
+        'primary': '#07172D',
+        'on-primary': '#FFFDF8',
+        'secondary': '#102746',
+        'on-secondary': '#F5F0E6',
+        'surface': '#041021',
+        'on-surface': '#F5F0E6',
+        'surface-navy': '#07172D',
+        'on-surface-navy': '#FFFDF8',
+        'surface-shelf': '#102746',
+        'on-surface-shelf': '#FFFDF8',
+        'surface-ivory': '#F5F0E6',
+        'on-surface-ivory': '#07172D',
+        'surface-card': '#FFFDF8',
+        'on-surface-card': '#07172D',
+        'accent': '#C8A76A',
+        'on-accent': '#041021',
+        'accent-soft': '#E6D2A7',
+        'on-accent-soft': '#07172D',
+        'outline': '#394760',
+        'outline-gold': '#755A25',
+        'outline-ivory': '#CAC6BD',
+        'muted-ivory': '#CAC6BD',
+        'muted-navy': '#515F78',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#2D5A3C',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'arabic': ['"Amiri"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'arabic-accent': ['24px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-md': ['11px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '600' }],
+        'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '1.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Manrope:wght@400;500;600;700&amp;family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- CONTEXTUAL LUXURY CHECKOUT HEADER -->
+    <header class="bg-surface-navy border-b border-outline-gold">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="../mohammedi-storefront/MohammediStorefront.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md uppercase text-soft-gold hover:text-ivory-white transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-body-lg">arrow_back</span>
+          <span class="hidden sm:inline">Return to Storefront</span>
+        </a>
+
+        <div class="flex flex-col items-center">
+          <span class="font-display text-headline-md text-ivory-white tracking-widest uppercase leading-none">MOHAMMEDI</span>
+          <span class="font-label text-label-sm text-champagne-gold uppercase mt-1">THE ATTAR &amp; PERFUME HOUSE</span>
+        </div>
+
+        <div class="inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase text-muted-ivory">
+          <span class="material-symbols-outlined text-champagne-gold text-body-lg">lock</span>
+          <span class="hidden sm:inline">Insured Checkout</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN CHECKOUT STAGE -->
+    <main class="flex-1 bg-surface-ivory text-on-surface-ivory py-section">
+      <div class="max-w-7xl mx-auto px-page-margin">
+
+        <!-- Page Heading -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-sm mb-gutter-xl pb-gutter-md border-b border-outline-ivory">
+          <div>
+            <span class="font-label text-label-md uppercase text-outline-gold">Client Acquisition</span>
+            <h1 class="font-display text-headline-lg-mobile lg:text-headline-lg text-primary-navy">Checkout &amp; Gift Presentation</h1>
+          </div>
+          <span lang="ar" dir="rtl" class="font-arabic text-arabic-accent text-outline-gold">تغليف فاخر</span>
+        </div>
+
+        <!-- Inline Order Confirmation Banner (Hidden until order placed) -->
+        <div id="order-confirmation" class="hidden mb-gutter-xl bg-surface-navy text-ivory-white border-2 border-champagne-gold rounded-sm p-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+          <div class="flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-champagne-gold text-headline-md">verified</span>
+            <div>
+              <span class="font-label text-label-sm uppercase text-champagne-gold">Order Confirmed • MOH-2026-8501</span>
+              <h2 class="font-headline text-headline-md text-ivory-white">Thank you, Murtaza. Your flacons are being prepared.</h2>
+              <p class="font-body text-body-sm text-muted-ivory pt-1">
+                Dispatching from our Bhendi Bazaar atelier in insured velvet packaging. Confirmation sent to murtaza.hakim@example.in.
+              </p>
+            </div>
+          </div>
+          <a href="../account-orders/AccountOrders.html" class="shrink-0 bg-accent text-on-accent px-gutter-md py-2.5 rounded-sm font-label text-label-md uppercase tracking-widest hover:bg-accent-soft transition-colors duration-state-change">
+            View Order History
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- LEFT COLUMN: ADDRESS, GIFT BOX, DELIVERY, PAYMENT -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-xl">
+
+            <!-- 1. DELIVERY ADDRESS -->
+            <section class="bg-surface-card border border-outline-ivory rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-outline-ivory pb-gutter-sm">
+                <h2 class="font-headline text-headline-md text-primary-navy">1. Delivery Address</h2>
+                <span class="font-label text-label-sm uppercase text-outline-gold">Primary Residence</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div>
+                  <label for="full-name" class="block font-label text-label-sm uppercase text-muted-navy mb-1">Full Name</label>
+                  <input id="full-name" type="text" value="Murtaza Hakim" class="w-full bg-surface-ivory border border-outline-ivory rounded-sm px-3 py-2 font-body text-body-md text-primary-navy focus:border-primary-navy focus:ring-0">
+                </div>
+                <div>
+                  <label for="phone" class="block font-label text-label-sm uppercase text-muted-navy mb-1">Mobile Number</label>
+                  <input id="phone" type="tel" value="+91 98201 44120" class="w-full bg-surface-ivory border border-outline-ivory rounded-sm px-3 py-2 font-body text-body-md text-primary-navy tabular-nums focus:border-primary-navy focus:ring-0">
+                </div>
+                <div class="sm:col-span-2">
+                  <label for="street" class="block font-label text-label-sm uppercase text-muted-navy mb-1">Street Address</label>
+                  <input id="street" type="text" value="42 Saifee Jubilee Street, Bhendi Bazaar" class="w-full bg-surface-ivory border border-outline-ivory rounded-sm px-3 py-2 font-body text-body-md text-primary-navy focus:border-primary-navy focus:ring-0">
+                </div>
+                <div>
+                  <label for="city" class="block font-label text-label-sm uppercase text-muted-navy mb-1">City</label>
+                  <input id="city" type="text" value="Mumbai" class="w-full bg-surface-ivory border border-outline-ivory rounded-sm px-3 py-2 font-body text-body-md text-primary-navy focus:border-primary-navy focus:ring-0">
+                </div>
+                <div>
+                  <label for="pincode" class="block font-label text-label-sm uppercase text-muted-navy mb-1">PIN Code</label>
+                  <input id="pincode" type="text" value="400003" class="w-full bg-surface-ivory border border-outline-ivory rounded-sm px-3 py-2 font-body text-body-md text-primary-navy tabular-nums focus:border-primary-navy focus:ring-0">
+                </div>
+              </div>
+            </section>
+
+            <!-- 2. VELVET BOX & GIFT PRESENTATION -->
+            <section class="bg-surface-card border border-outline-ivory rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-outline-ivory pb-gutter-sm">
+                <h2 class="font-headline text-headline-md text-primary-navy">2. Velvet Box &amp; Gift Presentation</h2>
+                <span class="font-label text-label-sm uppercase text-outline-gold">House Packaging</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <button type="button" onclick="selectGift(this, &#39;Signature Navy Velvet Box&#39;, 0)" class="gift-opt flex flex-col justify-between gap-gutter-xs p-gutter-md rounded-sm border-2 border-primary-navy bg-primary-navy text-ivory-white text-left transition-colors duration-state-change">
+                  <div class="flex items-center justify-between w-full">
+                    <span class="font-headline text-headline-sm">Navy Velvet Box</span>
+                    <span class="font-label text-label-sm uppercase text-soft-gold">Complimentary</span>
+                  </div>
+                  <p class="font-body text-body-sm text-muted-ivory">Cushioned midnight navy case with gold-stamped house crest and glass dipstick.</p>
+                </button>
+
+                <button type="button" onclick="selectGift(this, &#39;Walnut &amp; Brass Collector Box&#39;, 450)" class="gift-opt flex flex-col justify-between gap-gutter-xs p-gutter-md rounded-sm border border-outline-ivory bg-surface-ivory text-primary-navy text-left hover:border-champagne-gold transition-colors duration-state-change">
+                  <div class="flex items-center justify-between w-full">
+                    <span class="font-headline text-headline-sm">Walnut &amp; Brass Box</span>
+                    <span class="font-title text-body-md tabular-nums">+₹450</span>
+                  </div>
+                  <p class="font-body text-body-sm text-muted-navy">Handcrafted dark teak keepsake chest with brass clasp, ideal for weddings and Majlis gifting.</p>
+                </button>
+              </div>
+
+              <div>
+                <label for="gift-note" class="block font-label text-label-sm uppercase text-muted-navy mb-1">Personalized Gift Card Message (Optional)</label>
+                <textarea id="gift-note" rows="2" placeholder="Write a personal note in English or Arabic to be inscribed on cream cotton cardstock..." class="w-full bg-surface-ivory border border-outline-ivory rounded-sm px-3 py-2 font-body text-body-md text-primary-navy placeholder:text-muted-navy focus:border-primary-navy focus:ring-0"></textarea>
+              </div>
+            </section>
+
+            <!-- 3. INSURED COURIER DELIVERY -->
+            <section class="bg-surface-card border border-outline-ivory rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-outline-ivory pb-gutter-sm">
+                <h2 class="font-headline text-headline-md text-primary-navy">3. Insured Courier Delivery</h2>
+                <span class="font-label text-label-sm uppercase text-outline-gold">Fragile Glass Care</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <button type="button" onclick="selectDelivery(this, &#39;Insured Pan-India Express&#39;, 0)" class="del-opt flex flex-col justify-between gap-gutter-xs p-gutter-md rounded-sm border-2 border-primary-navy bg-primary-navy text-ivory-white text-left transition-colors duration-state-change">
+                  <div class="flex items-center justify-between w-full">
+                    <span class="font-headline text-headline-sm">Insured Express</span>
+                    <span class="font-label text-label-sm uppercase text-soft-gold">Free Above ₹2,500</span>
+                  </div>
+                  <p class="font-body text-body-sm text-muted-ivory">Delivered in 2–4 business days with tamper-evident seal.</p>
+                </button>
+
+                <button type="button" onclick="selectDelivery(this, &#39;Same-Day Mumbai Concierge&#39;, 250)" class="del-opt flex flex-col justify-between gap-gutter-xs p-gutter-md rounded-sm border border-outline-ivory bg-surface-ivory text-primary-navy text-left hover:border-champagne-gold transition-colors duration-state-change">
+                  <div class="flex items-center justify-between w-full">
+                    <span class="font-headline text-headline-sm">Mumbai Concierge</span>
+                    <span class="font-title text-body-md tabular-nums">+₹250</span>
+                  </div>
+                  <p class="font-body text-body-sm text-muted-navy">Hand-delivered the same evening across South &amp; Central Mumbai.</p>
+                </button>
+              </div>
+            </section>
+
+            <!-- 4. PAYMENT METHOD -->
+            <section class="bg-surface-card border border-outline-ivory rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-outline-ivory pb-gutter-sm">
+                <h2 class="font-headline text-headline-md text-primary-navy">4. Payment Method</h2>
+                <span class="font-label text-label-sm uppercase text-outline-gold">256-Bit Encrypted</span>
+              </div>
+
+              <div class="flex flex-wrap gap-gutter-sm">
+                <button type="button" onclick="selectPayment(this, &#39;upi&#39;)" class="pay-tab px-4 py-2 rounded-sm border-2 border-primary-navy bg-primary-navy text-ivory-white font-label text-label-md uppercase">UPI / QR</button>
+                <button type="button" onclick="selectPayment(this, &#39;card&#39;)" class="pay-tab px-4 py-2 rounded-sm border border-outline-ivory bg-surface-ivory text-primary-navy font-label text-label-md uppercase hover:border-champagne-gold">Credit / Debit Card</button>
+                <button type="button" onclick="selectPayment(this, &#39;cod&#39;)" class="pay-tab px-4 py-2 rounded-sm border border-outline-ivory bg-surface-ivory text-primary-navy font-label text-label-md uppercase hover:border-champagne-gold">Cash on Delivery</button>
+              </div>
+
+              <div id="pay-upi" class="pay-panel pt-gutter-xs">
+                <label for="upi-id" class="block font-label text-label-sm uppercase text-muted-navy mb-1">UPI ID (GPay, PhonePe, Paytm)</label>
+                <input id="upi-id" type="text" placeholder="murtaza.hakim@okicici" class="w-full bg-surface-ivory border border-outline-ivory rounded-sm px-3 py-2 font-body text-body-md text-primary-navy focus:border-primary-navy focus:ring-0">
+              </div>
+
+              <div id="pay-card" class="pay-panel hidden grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs">
+                <div class="sm:col-span-2">
+                  <label for="card-num" class="block font-label text-label-sm uppercase text-muted-navy mb-1">Card Number</label>
+                  <input id="card-num" type="text" placeholder="4532 •••• •••• 8841" class="w-full bg-surface-ivory border border-outline-ivory rounded-sm px-3 py-2 font-body text-body-md text-primary-navy tabular-nums focus:border-primary-navy focus:ring-0">
+                </div>
+                <div>
+                  <label for="card-exp" class="block font-label text-label-sm uppercase text-muted-navy mb-1">Expiry</label>
+                  <input id="card-exp" type="text" placeholder="08 / 29" class="w-full bg-surface-ivory border border-outline-ivory rounded-sm px-3 py-2 font-body text-body-md text-primary-navy tabular-nums focus:border-primary-navy focus:ring-0">
+                </div>
+                <div>
+                  <label for="card-cvv" class="block font-label text-label-sm uppercase text-muted-navy mb-1">CVV</label>
+                  <input id="card-cvv" type="password" placeholder="•••" class="w-full bg-surface-ivory border border-outline-ivory rounded-sm px-3 py-2 font-body text-body-md text-primary-navy tabular-nums focus:border-primary-navy focus:ring-0">
+                </div>
+              </div>
+
+              <div id="pay-cod" class="pay-panel hidden pt-gutter-xs">
+                <p class="font-body text-body-md text-muted-navy">
+                  Pay via cash or UPI upon delivery. Available on all insured domestic orders up to ₹15,000.
+                </p>
+              </div>
+            </section>
+
+          </div>
+
+          <!-- RIGHT COLUMN: DEEP NAVY ORDER SUMMARY -->
+          <aside class="lg:col-span-5 bg-surface-navy text-ivory-white border-2 border-outline-gold rounded-sm p-gutter-lg flex flex-col gap-gutter-lg sticky top-6">
+            <div class="flex items-center justify-between border-b border-outline pb-gutter-sm">
+              <h2 class="font-headline text-headline-md text-ivory-white">Order Summary</h2>
+              <span class="font-label text-label-sm uppercase text-champagne-gold tabular-nums">2 Flacons</span>
+            </div>
+
+            <!-- Line Items -->
+            <div class="flex flex-col gap-gutter-md border-b border-outline pb-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPlJ3bnWYott9FX22zi6BSmXXvghS11H0GGMv_TEYkiHbpJl8B-bV5pW-hxyV5HNlgXUA8AjM_cBWYEIeLP7VW2jRRr6pVYivG3MTs5TT4vVCHsnR89Q1nKVcffDqxtsyOpvOFwtej6DSwFDHfCqF1H6L6-Muaww55qM5L3EWqBkBMLpUf-XQeE1rqbV1yjwJ94ovAPS4uFcWDoH-zR3l2gk9OVNTblFF55kS9cPZHKnKMitPH69znx45R-10" alt="Majlis Al-Noor" class="w-14 h-16 object-cover rounded-sm border border-outline">
+                  <div>
+                    <p class="font-headline text-title-md text-ivory-white">Majlis Al-Noor</p>
+                    <p class="font-body text-body-sm text-muted-ivory">12 ml (1 Tola) • Qty: 1</p>
+                  </div>
+                </div>
+                <span class="font-title text-title-md text-soft-gold tabular-nums">₹2,450</span>
+              </div>
+
+              <div class="flex items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCIxwVtNP0lRUVjnGeDQgqJs1PiUKSFZDXItJD2e8LtCxm3ggFkHaECRYHbJIM24IAc7IHB2mzjGZ0kfxS-BdbW8kfzJRtUn_cOSEc8McQLdmouJHghhHGdQD8rZCsFMWv_e-JX2I0dnCT8SDSY-WVmTmtDxix7zHf6Ib-J5rf1_XsjEngI-ZYfq6VS3b6jdqSD5Pqp1lpohB1UYDsI6s0xsWsffCvAPxatqUtolxHeM5x6c-Ts52jp7iDQPQ" alt="Royal Musk Al-Tahara" class="w-14 h-16 object-cover rounded-sm border border-outline">
+                  <div>
+                    <p class="font-headline text-title-md text-ivory-white">Royal Musk Al-Tahara</p>
+                    <p class="font-body text-body-sm text-muted-ivory">12 ml (1 Tola) • Qty: 1</p>
+                  </div>
+                </div>
+                <span class="font-title text-title-md text-soft-gold tabular-nums">₹1,650</span>
+              </div>
+            </div>
+
+            <!-- Totals -->
+            <div class="flex flex-col gap-gutter-sm border-b border-outline pb-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-md text-muted-ivory">Fragrances Subtotal</span>
+                <span class="font-title text-body-md text-ivory-white tabular-nums">₹4,100</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span id="summary-gift-label" class="font-body text-body-md text-muted-ivory">Signature Navy Velvet Box</span>
+                <span id="summary-gift-price" class="font-title text-body-md text-soft-gold tabular-nums">Complimentary</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span id="summary-del-label" class="font-body text-body-md text-muted-ivory">Insured Pan-India Express</span>
+                <span id="summary-del-price" class="font-title text-body-md text-soft-gold tabular-nums">Free</span>
+              </div>
+            </div>
+
+            <div class="flex items-baseline justify-between">
+              <span class="font-label text-label-lg uppercase text-champagne-gold">Total Payable</span>
+              <span id="summary-total" class="font-headline text-headline-lg text-ivory-white tabular-nums">₹4,100</span>
+            </div>
+
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="placeOrder()" class="w-full bg-accent text-on-accent py-3.5 rounded-sm border border-accent uppercase tracking-widest transition-colors duration-state-change hover:bg-accent-soft">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Place Insured Order</span>
+            </button>
+
+            <p class="font-body text-body-sm text-muted-ivory text-center">
+              Includes complimentary glass applicator dipstick &amp; batch authenticity certificate.
+            </p>
+          </aside>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- COMPACT CHECKOUT FOOTER -->
+    <footer class="bg-surface text-on-surface py-gutter-lg border-t border-outline">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-sm text-muted-ivory">© 2026 MOHAMMEDI — The Attar &amp; Perfume House.</p>
+        <p class="font-label text-label-sm uppercase text-champagne-gold">Bhendi Bazaar Heritage Quarter, Mumbai</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const baseSubtotal = 4100;
+    let giftCost = 0;
+    let deliveryCost = 0;
+
+    function updateTotals() {
+      const total = baseSubtotal + giftCost + deliveryCost;
+      document.getElementById('summary-total').textContent = '₹' + total.toLocaleString('en-IN');
+    }
+
+    function selectGift(btn, label, cost) {
+      giftCost = cost;
+      document.getElementById('summary-gift-label').textContent = label;
+      document.getElementById('summary-gift-price').textContent = cost === 0 ? 'Complimentary' : '₹' + cost.toLocaleString('en-IN');
+
+      document.querySelectorAll('.gift-opt').forEach(opt => {
+        opt.classList.remove('border-2', 'border-primary-navy', 'bg-primary-navy', 'text-ivory-white');
+        opt.classList.add('border', 'border-outline-ivory', 'bg-surface-ivory', 'text-primary-navy');
+        opt.querySelector('p').classList.remove('text-muted-ivory');
+        opt.querySelector('p').classList.add('text-muted-navy');
+      });
+      btn.classList.remove('border', 'border-outline-ivory', 'bg-surface-ivory', 'text-primary-navy');
+      btn.classList.add('border-2', 'border-primary-navy', 'bg-primary-navy', 'text-ivory-white');
+      btn.querySelector('p').classList.remove('text-muted-navy');
+      btn.querySelector('p').classList.add('text-muted-ivory');
+      updateTotals();
+    }
+
+    function selectDelivery(btn, label, cost) {
+      deliveryCost = cost;
+      document.getElementById('summary-del-label').textContent = label;
+      document.getElementById('summary-del-price').textContent = cost === 0 ? 'Free' : '₹' + cost.toLocaleString('en-IN');
+
+      document.querySelectorAll('.del-opt').forEach(opt => {
+        opt.classList.remove('border-2', 'border-primary-navy', 'bg-primary-navy', 'text-ivory-white');
+        opt.classList.add('border', 'border-outline-ivory', 'bg-surface-ivory', 'text-primary-navy');
+        opt.querySelector('p').classList.remove('text-muted-ivory');
+        opt.querySelector('p').classList.add('text-muted-navy');
+      });
+      btn.classList.remove('border', 'border-outline-ivory', 'bg-surface-ivory', 'text-primary-navy');
+      btn.classList.add('border-2', 'border-primary-navy', 'bg-primary-navy', 'text-ivory-white');
+      btn.querySelector('p').classList.remove('text-muted-navy');
+      btn.querySelector('p').classList.add('text-muted-ivory');
+      updateTotals();
+    }
+
+    function selectPayment(btn, key) {
+      document.querySelectorAll('.pay-tab').forEach(tab => {
+        tab.classList.remove('border-2', 'border-primary-navy', 'bg-primary-navy', 'text-ivory-white');
+        tab.classList.add('border', 'border-outline-ivory', 'bg-surface-ivory', 'text-primary-navy');
+      });
+      btn.classList.remove('border', 'border-outline-ivory', 'bg-surface-ivory', 'text-primary-navy');
+      btn.classList.add('border-2', 'border-primary-navy', 'bg-primary-navy', 'text-ivory-white');
+
+      document.querySelectorAll('.pay-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('pay-' + key).classList.remove('hidden');
+    }
+
+    function placeOrder() {
+      const banner = document.getElementById('order-confirmation');
+      banner.classList.remove('hidden');
+      banner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  </script>
+
+
+</body></html>

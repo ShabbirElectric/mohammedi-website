@@ -1,0 +1,707 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Majlis Al-Noor — MOHAMMEDI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#041021',
+        'primary-navy': '#07172D',
+        'secondary-navy': '#102746',
+        'champagne-gold': '#C8A76A',
+        'soft-gold': '#E6D2A7',
+        'warm-ivory': '#F5F0E6',
+        'ivory-white': '#FFFDF8',
+        'primary': '#07172D',
+        'on-primary': '#FFFDF8',
+        'secondary': '#102746',
+        'on-secondary': '#F5F0E6',
+        'surface': '#041021',
+        'on-surface': '#F5F0E6',
+        'surface-navy': '#07172D',
+        'on-surface-navy': '#FFFDF8',
+        'surface-shelf': '#102746',
+        'on-surface-shelf': '#FFFDF8',
+        'surface-ivory': '#F5F0E6',
+        'on-surface-ivory': '#07172D',
+        'surface-card': '#FFFDF8',
+        'on-surface-card': '#07172D',
+        'accent': '#C8A76A',
+        'on-accent': '#041021',
+        'accent-soft': '#E6D2A7',
+        'on-accent-soft': '#07172D',
+        'outline': '#394760',
+        'outline-gold': '#755A25',
+        'outline-ivory': '#CAC6BD',
+        'muted-ivory': '#CAC6BD',
+        'muted-navy': '#515F78',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#2D5A3C',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'arabic': ['"Amiri"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'arabic-accent': ['24px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-md': ['11px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '600' }],
+        'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '1.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Manrope:wght@400;500;600;700&amp;family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- SLIM ANNOUNCEMENT BAR -->
+    <div class="bg-secondary-navy border-b border-outline text-soft-gold py-2 px-page-margin">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-soft-gold">
+          Complimentary Insured Delivery Across India Above ₹2,500
+        </p>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-muted-ivory hidden sm:block">
+          Authentic Dawoodi Bohra Heritage Selections • Pure Alcohol-Free Attars
+        </p>
+      </div>
+    </div>
+
+    <!-- LUXURY STOREFRONT HEADER (VERBATIM SHELL) -->
+    <header class="sticky top-0 z-40 bg-surface-navy border-b border-outline-gold">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <!-- Brand Mark -->
+        <a href="../mohammedi-storefront/MohammediStorefront.html" class="flex flex-col shrink-0 group">
+          <span data-design-text-token="headline-md" class="font-display text-headline-md text-ivory-white tracking-widest uppercase leading-none group-hover:text-soft-gold transition-colors duration-state-change">
+            MOHAMMEDI
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-champagne-gold uppercase mt-1">
+            THE ATTAR &amp; PERFUME HOUSE
+          </span>
+        </a>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Primary navigation" class="hidden xl:flex items-center gap-gutter-sm">
+          <a href="../mohammedi-storefront/MohammediStorefront.html" class="whitespace-nowrap font-label text-label-md uppercase text-ivory-white hover:text-champagne-gold transition-colors duration-state-change px-1">Home</a>
+          <a href="../mohammedi-storefront/MohammediStorefront.html#catalogue" class="whitespace-nowrap font-label text-label-md uppercase text-ivory-white hover:text-champagne-gold transition-colors duration-state-change px-1">Shop All</a>
+          <a href="../mohammedi-storefront/MohammediStorefront.html#library" class="whitespace-nowrap font-label text-label-md uppercase text-champagne-gold border-b border-champagne-gold pb-0.5 px-1">Attars</a>
+          <a href="../mohammedi-storefront/MohammediStorefront.html#catalogue" class="whitespace-nowrap font-label text-label-md uppercase text-ivory-white hover:text-champagne-gold transition-colors duration-state-change px-1">Perfumes</a>
+          <a href="../mohammedi-storefront/MohammediStorefront.html#shelf-oud" class="whitespace-nowrap font-label text-label-md uppercase text-ivory-white hover:text-champagne-gold transition-colors duration-state-change px-1">Oud Collection</a>
+          <a href="../mohammedi-storefront/MohammediStorefront.html#shelf-musk" class="whitespace-nowrap font-label text-label-md uppercase text-ivory-white hover:text-champagne-gold transition-colors duration-state-change px-1">Musk Collection</a>
+          <a href="../mohammedi-storefront/MohammediStorefront.html#heritage" class="whitespace-nowrap font-label text-label-md uppercase text-ivory-white hover:text-champagne-gold transition-colors duration-state-change px-1">Heritage Collection</a>
+          <a href="../mohammedi-storefront/MohammediStorefront.html#heritage" class="whitespace-nowrap font-label text-label-md uppercase text-ivory-white hover:text-champagne-gold transition-colors duration-state-change px-1">About Us</a>
+          <a href="#contact" class="whitespace-nowrap font-label text-label-md uppercase text-ivory-white hover:text-champagne-gold transition-colors duration-state-change px-1">Contact</a>
+        </nav>
+
+        <!-- Utility Icons -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search fragrances" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-ivory-white border border-transparent hover:text-champagne-gold hover:border-outline transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">search</span>
+          </button>
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Client account" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-ivory-white border border-transparent hover:text-champagne-gold hover:border-outline transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">person</span>
+          </button>
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Wishlist" class="relative inline-flex items-center justify-center w-9 h-9 rounded-sm text-ivory-white border border-transparent hover:text-champagne-gold hover:border-outline transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">favorite</span>
+            <span id="wishlist-dot" class="hidden absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-accent"></span>
+          </button>
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Shopping Bag" onclick="toggleBag(true)" class="relative inline-flex items-center justify-center w-9 h-9 rounded-sm text-ivory-white border border-transparent hover:text-champagne-gold hover:border-outline transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">shopping_bag</span>
+            <span id="bag-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-accent text-on-accent font-label text-label-sm tabular-nums">2</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- BREADCRUMB STRIP -->
+      <div class="bg-surface border-b border-outline px-page-margin py-3">
+        <nav aria-label="Breadcrumb" class="max-w-7xl mx-auto flex flex-wrap items-center gap-gutter-sm font-label text-label-sm uppercase text-muted-ivory">
+          <a href="../mohammedi-storefront/MohammediStorefront.html" class="hover:text-champagne-gold transition-colors duration-state-change">Home</a>
+          <span class="text-outline">/</span>
+          <a href="../mohammedi-storefront/MohammediStorefront.html#library" class="hover:text-champagne-gold transition-colors duration-state-change">Attars</a>
+          <span class="text-outline">/</span>
+          <a href="../mohammedi-storefront/MohammediStorefront.html#heritage" class="hover:text-champagne-gold transition-colors duration-state-change">Heritage Collection</a>
+          <span class="text-outline">/</span>
+          <span class="text-soft-gold">Majlis Al-Noor</span>
+        </nav>
+      </div>
+
+      <!-- PRIMARY PRODUCT STAGE (WARM IVORY EDITORIAL SHOWCASE) -->
+      <section class="bg-surface-ivory text-on-surface-ivory py-section border-b border-outline-ivory">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left: Bottle Gallery -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <div class="bg-surface-card border border-outline-ivory rounded-sm p-gutter-md">
+              <div class="aspect-[4/5] w-full overflow-hidden rounded-sm bg-surface-navy">
+                <img id="main-product-image" src="https://lh3.googleusercontent.com/aida/ALJJyrDPlJ3bnWYott9FX22zi6BSmXXvghS11H0GGMv_TEYkiHbpJl8B-bV5pW-hxyV5HNlgXUA8AjM_cBWYEIeLP7VW2jRRr6pVYivG3MTs5TT4vVCHsnR89Q1nKVcffDqxtsyOpvOFwtej6DSwFDHfCqF1H6L6-Muaww55qM5L3EWqBkBMLpUf-XQeE1rqbV1yjwJ94ovAPS4uFcWDoH-zR3l2gk9OVNTblFF55kS9cPZHKnKMitPH69znx45R-10" alt="Majlis Al-Noor heritage crystal attar decanter" class="w-full h-full object-cover">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-gutter-md">
+              <button type="button" onclick="selectGalleryImage(&#39;../../images/bottle_bohra_majlis.jpg&#39;, &#39;Majlis Al-Noor crystal attar decanter&#39;, this)" class="gallery-thumb border-2 border-primary-navy bg-surface-card p-1 rounded-sm overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPlJ3bnWYott9FX22zi6BSmXXvghS11H0GGMv_TEYkiHbpJl8B-bV5pW-hxyV5HNlgXUA8AjM_cBWYEIeLP7VW2jRRr6pVYivG3MTs5TT4vVCHsnR89Q1nKVcffDqxtsyOpvOFwtej6DSwFDHfCqF1H6L6-Muaww55qM5L3EWqBkBMLpUf-XQeE1rqbV1yjwJ94ovAPS4uFcWDoH-zR3l2gk9OVNTblFF55kS9cPZHKnKMitPH69znx45R-10" alt="Bottle front view" class="w-full h-24 object-cover rounded-sm">
+              </button>
+              <button type="button" onclick="selectGalleryImage(&#39;../../images/heritage_distillation.jpg&#39;, &#39;Traditional copper deg-bhapka distillation and botanicals&#39;, this)" class="gallery-thumb border border-outline-ivory bg-surface-card p-1 rounded-sm overflow-hidden hover:border-champagne-gold transition-colors duration-state-change">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-dEb-80Y8UeZekgiJsWLZ2sFLSYjcRKeSLU1tePZa17g9awMih8cmooqfg1YLv6sS5wms4ANyPPgq3fWqSdHhP_BEVAsrCMftfsgcGfBJY4iTQnNRMpaBxQSYX8ghxdM7U9BgmthlGNYbdYrPvBcR9O_rJ_FPCoO6DsTfnnJuPtyo4_d0V_bT1-uJaBzUDdmMHwznvkOifEioWLU7uBzX8ixEo9zv-xu8Rim1LxN-K6fpTCrVLnk8zhk5d9HmHQ" alt="Distillation botanicals" class="w-full h-24 object-cover rounded-sm">
+              </button>
+              <button type="button" onclick="selectGalleryImage(&#39;../../images/hero_attar_flacons.jpg&#39;, &#39;MOHAMMEDI collector flacons on navy stone plinth&#39;, this)" class="gallery-thumb border border-outline-ivory bg-surface-card p-1 rounded-sm overflow-hidden hover:border-champagne-gold transition-colors duration-state-change">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAyXL_DIFNE1lBDvPkNgILel2L-_g7AAMX7Y7Kv28-67IrAq5S_lx21nA2PDLo5virTToAjrTiFz5XfsL4diPuDlRHv4HqtaAE3EDFmFfKLmSPoyL6u_u9ZcnQBff4p78eh2Ws03MX6fLuqvFlO-U1mW_V8nrzFyNlpKpEVN8oz6IISK4Vqkc0_lkt2qeccTqk2zJrJJ4ZajzjN1bo4gX70eKDeMItlm1lYvXVrSyEsaR80zVHIPslNuTZ-mA" alt="House collection context" class="w-full h-24 object-cover rounded-sm">
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Product Details & Bottle Size Selector -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm border-b border-outline-ivory pb-gutter-lg">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <span class="inline-flex items-center px-2.5 py-1 rounded-sm bg-primary-navy text-ivory-white font-label text-label-sm uppercase">
+                  Dawoodi Bohra Heritage • Pure Attar
+                </span>
+                <span lang="ar" dir="rtl" class="font-arabic text-arabic-accent text-outline-gold">مجلس النور</span>
+              </div>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-primary-navy text-balance">
+                Majlis Al-Noor
+              </h1>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-muted-navy">
+                Alcohol-Free Concentrated Perfume Oil • Aged 90 Days in Sandalwood
+              </p>
+
+              <div class="flex items-baseline gap-gutter-md pt-gutter-xs">
+                <span id="pdp-price" class="font-headline text-headline-lg text-primary-navy tabular-nums">₹2,450</span>
+                <span id="pdp-selected-size-label" class="font-label text-label-md uppercase text-outline-gold">
+                  12 ml (1 Tola) Crystal Decanter
+                </span>
+              </div>
+
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-primary-navy max-w-prose text-pretty pt-gutter-xs">
+                Composed for celebratory Majlis gatherings and quiet evening devotion, Majlis Al-Noor opens with warm Kashmiri saffron over hand-harvested Taif rose petals, settling into a tranquil bed of aged Cambodian oud and Mysore sandalwood.
+              </p>
+            </div>
+
+            <!-- Interactive Bottle Size Selector -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-primary-navy">
+                  Select Bottle Size
+                </span>
+                <span class="font-body text-body-sm text-muted-navy">1 Tola = 12 ml</span>
+              </div>
+
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-sm" role="radiogroup" aria-label="Bottle size options">
+                <button type="button" onclick="selectSize(this, &#39;3 ml Sample Vial&#39;, 750)" class="size-option flex flex-col items-start gap-1 p-3 rounded-sm border border-outline-ivory bg-surface-card text-primary-navy hover:border-champagne-gold transition-colors duration-state-change text-left">
+                  <span class="font-label text-label-md uppercase">3 ml</span>
+                  <span class="font-body text-body-sm text-muted-navy">Sample Vial</span>
+                  <span class="font-title text-body-md tabular-nums pt-1">₹750</span>
+                </button>
+
+                <button type="button" onclick="selectSize(this, &#39;6 ml (Half Tola) Flacon&#39;, 1350)" class="size-option flex flex-col items-start gap-1 p-3 rounded-sm border border-outline-ivory bg-surface-card text-primary-navy hover:border-champagne-gold transition-colors duration-state-change text-left">
+                  <span class="font-label text-label-md uppercase">6 ml</span>
+                  <span class="font-body text-body-sm text-muted-navy">Half Tola</span>
+                  <span class="font-title text-body-md tabular-nums pt-1">₹1,350</span>
+                </button>
+
+                <button type="button" onclick="selectSize(this, &#39;12 ml (1 Tola) Crystal Decanter&#39;, 2450)" class="size-option flex flex-col items-start gap-1 p-3 rounded-sm border-2 border-primary-navy bg-primary-navy text-ivory-white transition-colors duration-state-change text-left">
+                  <span class="font-label text-label-md uppercase text-soft-gold">12 ml</span>
+                  <span class="font-body text-body-sm text-muted-ivory">1 Tola Classic</span>
+                  <span class="font-title text-body-md tabular-nums pt-1">₹2,450</span>
+                </button>
+
+                <button type="button" onclick="selectSize(this, &#39;24 ml (2 Tola) Collector Decanter&#39;, 4600)" class="size-option flex flex-col items-start gap-1 p-3 rounded-sm border border-outline-ivory bg-surface-card text-primary-navy hover:border-champagne-gold transition-colors duration-state-change text-left">
+                  <span class="font-label text-label-md uppercase">24 ml</span>
+                  <span class="font-body text-body-sm text-muted-navy">2 Tola Reserve</span>
+                  <span class="font-title text-body-md tabular-nums pt-1">₹4,600</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Quantity & Add to Bag Actions -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-md pt-gutter-xs">
+              <div class="inline-flex items-center justify-between border border-outline-ivory bg-surface-card rounded-sm px-2 h-12 sm:w-36">
+                <button type="button" onclick="updateQty(-1)" aria-label="Decrease quantity" class="w-8 h-8 flex items-center justify-center text-primary-navy hover:text-outline-gold">
+                  <span class="material-symbols-outlined text-body-lg">remove</span>
+                </button>
+                <span id="pdp-qty" class="font-title text-title-md text-primary-navy tabular-nums">1</span>
+                <button type="button" onclick="updateQty(1)" aria-label="Increase quantity" class="w-8 h-8 flex items-center justify-center text-primary-navy hover:text-outline-gold">
+                  <span class="material-symbols-outlined text-body-lg">add</span>
+                </button>
+              </div>
+
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="addPdpToBag()" class="flex-1 h-12 inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg rounded-sm border border-primary uppercase tracking-widest transition-colors duration-state-change hover:bg-secondary">
+                <span class="material-symbols-outlined text-body-lg" aria-hidden="true">shopping_bag</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Add to Bag</span>
+              </button>
+
+              <button type="button" onclick="toggleWishlist(this)" aria-label="Save to Wishlist" class="h-12 w-12 shrink-0 inline-flex items-center justify-center border border-outline-ivory bg-surface-card text-primary-navy rounded-sm hover:border-primary-navy transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md">favorite</span>
+              </button>
+            </div>
+
+            <!-- House Assurances -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-md border-t border-outline-ivory">
+              <div class="flex items-start gap-gutter-xs">
+                <span class="material-symbols-outlined text-outline-gold text-body-lg">water_drop</span>
+                <div>
+                  <p class="font-label text-label-sm uppercase text-primary-navy">100% Alcohol-Free</p>
+                  <p class="font-body text-body-sm text-muted-navy">Pure botanical oil</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-xs">
+                <span class="material-symbols-outlined text-outline-gold text-body-lg">verified</span>
+                <div>
+                  <p class="font-label text-label-sm uppercase text-primary-navy">Deg-Bhapka Craft</p>
+                  <p class="font-body text-body-sm text-muted-navy">Copper pot distilled</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-xs">
+                <span class="material-symbols-outlined text-outline-gold text-body-lg">inventory_2</span>
+                <div>
+                  <p class="font-label text-label-sm uppercase text-primary-navy">Velvet Boxed</p>
+                  <p class="font-body text-body-sm text-muted-navy">Glass dipstick included</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- OLFACTORY NOTES BREAKDOWN & PERFORMANCE (DEEP NAVY ARCHITECTURAL SECTION) -->
+      <section class="bg-surface-navy text-on-surface-navy py-section-lg border-b border-outline-gold">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl pb-gutter-md border-b border-outline">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-champagne-gold">
+                Olfactory Architecture
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-ivory-white">
+                Fragrance Notes Breakdown
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-muted-ivory max-w-md">
+              A three-stage progression designed to evolve gracefully with body warmth over 12 to 16 hours.
+            </p>
+          </div>
+
+          <!-- 3-Tier Pyramid Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg mb-gutter-xl">
+
+            <!-- Top Notes -->
+            <article class="bg-surface border border-outline-gold rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-outline pb-gutter-sm">
+                <div>
+                  <span class="font-label text-label-sm uppercase text-champagne-gold">Stage I • 0–30 Mins</span>
+                  <h3 class="font-headline text-headline-md text-ivory-white">Top Notes</h3>
+                </div>
+                <span class="material-symbols-outlined text-champagne-gold text-headline-sm">air</span>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm">
+                <li class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-ivory-white">Kashmiri Saffron</span>
+                  <span class="font-body text-body-sm text-soft-gold">Warm Spice</span>
+                </li>
+                <li class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-ivory-white">Green Cardamom</span>
+                  <span class="font-body text-body-sm text-soft-gold">Aromatic</span>
+                </li>
+                <li class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-ivory-white">Calabrian Bergamot</span>
+                  <span class="font-body text-body-sm text-soft-gold">Crisp Citrus</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Heart Notes -->
+            <article class="bg-surface border border-outline-gold rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-outline pb-gutter-sm">
+                <div>
+                  <span class="font-label text-label-sm uppercase text-champagne-gold">Stage II • 1–5 Hours</span>
+                  <h3 class="font-headline text-headline-md text-ivory-white">Heart Notes</h3>
+                </div>
+                <span class="material-symbols-outlined text-champagne-gold text-headline-sm">spa</span>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm">
+                <li class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-ivory-white">Taif Damask Rose</span>
+                  <span class="font-body text-body-sm text-soft-gold">Velvet Floral</span>
+                </li>
+                <li class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-ivory-white">Omani Frankincense</span>
+                  <span class="font-body text-body-sm text-soft-gold">Sacred Resin</span>
+                </li>
+                <li class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-ivory-white">Jasmine Sambac</span>
+                  <span class="font-body text-body-sm text-soft-gold">Nectarous</span>
+                </li>
+              </ul>
+            </article>
+
+            <!-- Base Notes -->
+            <article class="bg-surface border border-outline-gold rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-outline pb-gutter-sm">
+                <div>
+                  <span class="font-label text-label-sm uppercase text-champagne-gold">Stage III • 6–16 Hours</span>
+                  <h3 class="font-headline text-headline-md text-ivory-white">Base Notes</h3>
+                </div>
+                <span class="material-symbols-outlined text-champagne-gold text-headline-sm">forest</span>
+              </div>
+              <ul class="flex flex-col gap-gutter-sm">
+                <li class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-ivory-white">Aged Cambodian Oud</span>
+                  <span class="font-body text-body-sm text-soft-gold">Deep Wood</span>
+                </li>
+                <li class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-ivory-white">Mysore Sandalwood</span>
+                  <span class="font-body text-body-sm text-soft-gold">Creamy Base</span>
+                </li>
+                <li class="flex items-center justify-between">
+                  <span class="font-title text-title-md text-ivory-white">White Ambergris</span>
+                  <span class="font-body text-body-sm text-soft-gold">Luminous Musk</span>
+                </li>
+              </ul>
+            </article>
+
+          </div>
+
+          <!-- Technical Specifications Strip -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md border-t border-outline pt-gutter-lg">
+            <div>
+              <span class="font-label text-label-sm uppercase text-champagne-gold">Concentration</span>
+              <p class="font-headline text-headline-sm text-ivory-white">100% Pure Attar Oil</p>
+            </div>
+            <div>
+              <span class="font-label text-label-sm uppercase text-champagne-gold">Skin Longevity</span>
+              <p class="font-headline text-headline-sm text-ivory-white tabular-nums">12–16 Hours</p>
+            </div>
+            <div>
+              <span class="font-label text-label-sm uppercase text-champagne-gold">Sillage Profile</span>
+              <p class="font-headline text-headline-sm text-ivory-white">Intimate to Moderate</p>
+            </div>
+            <div>
+              <span class="font-label text-label-sm uppercase text-champagne-gold">Application</span>
+              <p class="font-headline text-headline-sm text-ivory-white">Pulse Points &amp; Attire</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMPANION PAIRINGS FROM THE SAME SHELF (WARM IVORY) -->
+      <section class="bg-surface-ivory text-on-surface-ivory py-section-lg border-b border-outline-ivory">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md uppercase text-outline-gold">From the Same Shelf</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary-navy">
+                Complementary House Creations
+              </h2>
+            </div>
+            <a href="../mohammedi-storefront/MohammediStorefront.html#library" class="font-label text-label-md uppercase text-primary-navy border-b border-primary-navy pb-0.5 hover:text-outline-gold hover:border-outline-gold transition-colors duration-state-change">
+              Return to Fragrance Library
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <article class="h-full bg-surface-card border border-outline-ivory rounded-sm flex flex-col justify-between overflow-hidden">
+              <div class="bg-surface-ivory p-gutter-md aspect-[4/5] border-b border-outline-ivory">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDQuG8c9Hmav2g-3fQlcHG4w86D4rtWwLFWNIdaIKDpsyx8x-g0641jD57W6o2_jy5l5X6sSMiWOUPArjP7NUJwF3sBukQfQLFZ3phS2GcrDhiQLTiDFUHtCMirL2Ls1tTKqW3qBk-ApC0zHV2MGxezL2VPO2jjujfYa3ecKFFGihNBBCbLYGsCb-kb3TIQdvFBl8P-WER8qH0Fw1nAB7m9510N2W8xDwfBw0P-vfRvfi-o7c0AEg2U-1XV" alt="Sultan Al-Oud" class="w-full h-full object-cover rounded-sm">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-sm">
+                <h3 class="font-headline text-headline-sm text-primary-navy">Sultan Al-Oud</h3>
+                <p class="font-body text-body-sm text-muted-navy">Cambodian Agarwood • 12 ml</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="font-title text-title-md text-primary-navy tabular-nums">₹4,850</span>
+                  <button type="button" onclick="addToBag(&#39;Sultan Al-Oud (12 ml)&#39;, 4850)" class="font-label text-label-sm uppercase bg-primary text-on-primary px-3 py-1.5 rounded-sm hover:bg-secondary">Add to Bag</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="h-full bg-surface-card border border-outline-ivory rounded-sm flex flex-col justify-between overflow-hidden">
+              <div class="bg-surface-ivory p-gutter-md aspect-[4/5] border-b border-outline-ivory">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxd_D9Rf0xB5zWEIXo2qSOw2aCIXvrl99uQQ7e9XkWp931AFAuTEiXvlbWlZG7jmFoIzs7xGVEYofZ97zlFuywjQuSqDYZSWG0wywZGgczHJ4RjcCoJFluLhg2bUjC069cSkf9kVEBBgpRwPxcKLTd-8GO9Jpke8BXz9DI7LRjm4huny0n7LFw1ZWgUVVlp-kN42qAfdfPG_5I2Bzj-5BOPBlGmSMy1wmlmQ511mkfGFyd2OTU0GxuPaSm" alt="Shahi Taif Gulab" class="w-full h-full object-cover rounded-sm">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-sm">
+                <h3 class="font-headline text-headline-sm text-primary-navy">Shahi Taif Gulab</h3>
+                <p class="font-body text-body-sm text-muted-navy">Damask Rose • 12 ml</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="font-title text-title-md text-primary-navy tabular-nums">₹3,200</span>
+                  <button type="button" onclick="addToBag(&#39;Shahi Taif Gulab (12 ml)&#39;, 3200)" class="font-label text-label-sm uppercase bg-primary text-on-primary px-3 py-1.5 rounded-sm hover:bg-secondary">Add to Bag</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="h-full bg-surface-card border border-outline-ivory rounded-sm flex flex-col justify-between overflow-hidden">
+              <div class="bg-surface-ivory p-gutter-md aspect-[4/5] border-b border-outline-ivory">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCIxwVtNP0lRUVjnGeDQgqJs1PiUKSFZDXItJD2e8LtCxm3ggFkHaECRYHbJIM24IAc7IHB2mzjGZ0kfxS-BdbW8kfzJRtUn_cOSEc8McQLdmouJHghhHGdQD8rZCsFMWv_e-JX2I0dnCT8SDSY-WVmTmtDxix7zHf6Ib-J5rf1_XsjEngI-ZYfq6VS3b6jdqSD5Pqp1lpohB1UYDsI6s0xsWsffCvAPxatqUtolxHeM5x6c-Ts52jp7iDQPQ" alt="Royal Musk Al-Tahara" class="w-full h-full object-cover rounded-sm">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-sm">
+                <h3 class="font-headline text-headline-sm text-primary-navy">Musk Al-Tahara</h3>
+                <p class="font-body text-body-sm text-muted-navy">White Musk • 12 ml</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="font-title text-title-md text-primary-navy tabular-nums">₹1,650</span>
+                  <button type="button" onclick="addToBag(&#39;Musk Al-Tahara (12 ml)&#39;, 1650)" class="font-label text-label-sm uppercase bg-primary text-on-primary px-3 py-1.5 rounded-sm hover:bg-secondary">Add to Bag</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="h-full bg-surface-card border border-outline-ivory rounded-sm flex flex-col justify-between overflow-hidden">
+              <div class="bg-surface-ivory p-gutter-md aspect-[4/5] border-b border-outline-ivory">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7GpARAkBVxMbBtsbHqtroMrphLoWeXqy2KjXtoOD9GuSKr4hMuYBzzk92OcoMWAbUwoT-blxUnBpa2fL8qEarOtodlcvXvUoPjqAvxPbxdXKgNvgjgs-FBZEZWpfYHgb8MptxbOxRQptJKHQCk-19Cf1AxqzS3RaLIFb5eYmcM9UHrzY0vZulTHCekMsqfgKrU309xg6jNpZi2dpG4X51p4sk00Ik34iInC2H3JlA9e9xE5EPsLzLGEggBNjE9QE" alt="Zafran Imperial" class="w-full h-full object-cover rounded-sm">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-sm">
+                <h3 class="font-headline text-headline-sm text-primary-navy">Zafran Imperial</h3>
+                <p class="font-body text-body-sm text-muted-navy">Kashmiri Saffron • 12 ml</p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="font-title text-title-md text-primary-navy tabular-nums">₹2,890</span>
+                  <button type="button" onclick="addToBag(&#39;Zafran Imperial (12 ml)&#39;, 2890)" class="font-label text-label-sm uppercase bg-primary text-on-primary px-3 py-1.5 rounded-sm hover:bg-secondary">Add to Bag</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- LUXURY STOREFRONT FOOTER (VERBATIM SHELL) -->
+    <footer id="contact" class="bg-surface text-on-surface py-section">
+      <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 md:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-outline">
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <span class="font-display text-headline-md text-ivory-white tracking-widest uppercase">MOHAMMEDI</span>
+          <span class="font-label text-label-sm text-champagne-gold uppercase">THE ATTAR &amp; PERFUME HOUSE</span>
+          <p class="font-body text-body-sm text-muted-ivory max-w-prose pt-gutter-xs">
+            The Art of Timeless Fragrance. Traditional attars, treasured perfume oils, and authentic Dawoodi Bohra heritage selections.
+          </p>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 class="font-label text-label-md uppercase text-champagne-gold mb-1">Collections</h3>
+          <a href="../mohammedi-storefront/MohammediStorefront.html#library" class="font-body text-body-sm text-muted-ivory hover:text-ivory-white">Pure Attars</a>
+          <a href="../mohammedi-storefront/MohammediStorefront.html#catalogue" class="font-body text-body-sm text-muted-ivory hover:text-ivory-white">Eau de Parfum</a>
+          <a href="../mohammedi-storefront/MohammediStorefront.html#shelf-oud" class="font-body text-body-sm text-muted-ivory hover:text-ivory-white">Oud Collection</a>
+          <a href="../mohammedi-storefront/MohammediStorefront.html#shelf-musk" class="font-body text-body-sm text-muted-ivory hover:text-ivory-white">Musk Collection</a>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 class="font-label text-label-md uppercase text-champagne-gold mb-1">The Boutique</h3>
+          <p class="font-body text-body-sm text-muted-ivory">Bhendi Bazaar Heritage Quarter, Mumbai</p>
+          <p class="font-body text-body-sm text-muted-ivory">concierge@mohammediperfumes.in</p>
+          <p class="font-body text-body-sm text-soft-gold tabular-nums">+91 22 4890 1432</p>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto px-page-margin pt-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-sm text-muted-ivory">© 2026 MOHAMMEDI — The Attar &amp; Perfume House. All rights reserved.</p>
+        <p class="font-label text-label-sm uppercase text-champagne-gold">Crafted in Tradition</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- SLIDE-OVER SHOPPING BAG DRAWER -->
+  <div id="bag-drawer" class="hidden fixed inset-0 z-50 flex justify-end bg-surface/80">
+    <div class="w-full max-w-md bg-surface-navy border-l border-outline-gold h-full flex flex-col justify-between p-gutter-lg">
+      <div>
+        <div class="flex items-center justify-between pb-gutter-md border-b border-outline">
+          <h2 class="font-headline text-headline-md text-ivory-white">Your Shopping Bag</h2>
+          <button type="button" onclick="toggleBag(false)" aria-label="Close bag" class="text-muted-ivory hover:text-ivory-white">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+        <div id="bag-items" class="flex flex-col gap-gutter-md py-gutter-lg">
+          <div class="flex items-center justify-between border-b border-outline pb-3">
+            <div>
+              <p class="font-headline text-title-md text-ivory-white">Majlis Al-Noor (12 ml)</p>
+              <p class="font-body text-body-sm text-muted-ivory">Qty: 1</p>
+            </div>
+            <span class="font-title text-body-md text-soft-gold tabular-nums">₹2,450</span>
+          </div>
+          <div class="flex items-center justify-between border-b border-outline pb-3">
+            <div>
+              <p class="font-headline text-title-md text-ivory-white">Musk Al-Tahara (12 ml)</p>
+              <p class="font-body text-body-sm text-muted-ivory">Qty: 1</p>
+            </div>
+            <span class="font-title text-body-md text-soft-gold tabular-nums">₹1,650</span>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-outline-gold pt-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <span class="font-label text-label-lg uppercase text-muted-ivory">Subtotal</span>
+          <span id="bag-subtotal" class="font-title text-headline-sm text-ivory-white tabular-nums">₹4,100</span>
+        </div>
+        <button type="button" class="w-full bg-accent text-on-accent py-3 rounded-sm font-label text-label-lg uppercase tracking-widest hover:bg-accent-soft transition-colors duration-state-change">
+          Proceed to Checkout
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let currentSizeLabel = '12 ml (1 Tola) Crystal Decanter';
+    let currentPrice = 2450;
+    let currentQty = 1;
+
+    const bagState = [
+      { name: 'Majlis Al-Noor (12 ml)', price: 2450, qty: 1 },
+      { name: 'Musk Al-Tahara (12 ml)', price: 1650, qty: 1 }
+    ];
+
+    function selectGalleryImage(src, alt, btn) {
+      const mainImg = document.getElementById('main-product-image');
+      mainImg.src = src;
+      mainImg.alt = alt;
+      document.querySelectorAll('.gallery-thumb').forEach(el => {
+        el.classList.remove('border-2', 'border-primary-navy');
+        el.classList.add('border', 'border-outline-ivory');
+      });
+      btn.classList.remove('border', 'border-outline-ivory');
+      btn.classList.add('border-2', 'border-primary-navy');
+    }
+
+    function selectSize(btn, label, price) {
+      currentSizeLabel = label;
+      currentPrice = price;
+      document.getElementById('pdp-price').textContent = '₹' + price.toLocaleString('en-IN');
+      document.getElementById('pdp-selected-size-label').textContent = label;
+
+      document.querySelectorAll('.size-option').forEach(opt => {
+        opt.classList.remove('border-2', 'border-primary-navy', 'bg-primary-navy', 'text-ivory-white');
+        opt.classList.add('border', 'border-outline-ivory', 'bg-surface-card', 'text-primary-navy');
+        const spans = opt.querySelectorAll('span');
+        spans[0].classList.remove('text-soft-gold');
+        spans[1].classList.remove('text-muted-ivory');
+        spans[1].classList.add('text-muted-navy');
+      });
+
+      btn.classList.remove('border', 'border-outline-ivory', 'bg-surface-card', 'text-primary-navy');
+      btn.classList.add('border-2', 'border-primary-navy', 'bg-primary-navy', 'text-ivory-white');
+      const spans = btn.querySelectorAll('span');
+      spans[0].classList.add('text-soft-gold');
+      spans[1].classList.remove('text-muted-navy');
+      spans[1].classList.add('text-muted-ivory');
+    }
+
+    function updateQty(delta) {
+      currentQty = Math.max(1, currentQty + delta);
+      document.getElementById('pdp-qty').textContent = String(currentQty);
+    }
+
+    function toggleWishlist(btn) {
+      const dot = document.getElementById('wishlist-dot');
+      dot.classList.toggle('hidden');
+      btn.classList.toggle('text-champagne-gold');
+    }
+
+    function addPdpToBag() {
+      const itemName = `Majlis Al-Noor (${currentSizeLabel.split(' ')[0]} ${currentSizeLabel.split(' ')[1]})`;
+      addToBag(itemName, currentPrice, currentQty);
+    }
+
+    function toggleBag(open) {
+      document.getElementById('bag-drawer').classList.toggle('hidden', !open);
+    }
+
+    function addToBag(name, price, qty = 1) {
+      const existing = bagState.find(item => item.name === name);
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        bagState.push({ name, price, qty });
+      }
+      renderBag();
+      toggleBag(true);
+    }
+
+    function renderBag() {
+      const countEl = document.getElementById('bag-count');
+      const itemsEl = document.getElementById('bag-items');
+      const subtotalEl = document.getElementById('bag-subtotal');
+      const totalQty = bagState.reduce((sum, item) => sum + item.qty, 0);
+      const totalAmt = bagState.reduce((sum, item) => sum + item.price * item.qty, 0);
+      countEl.textContent = String(totalQty);
+      subtotalEl.textContent = '₹' + totalAmt.toLocaleString('en-IN');
+      itemsEl.innerHTML = bagState.map(item => `
+        <div class="flex items-center justify-between border-b border-outline pb-3">
+          <div>
+            <p class="font-headline text-title-md text-ivory-white">${item.name}</p>
+            <p class="font-body text-body-sm text-muted-ivory">Qty: ${item.qty}</p>
+          </div>
+          <span class="font-title text-body-md text-soft-gold tabular-nums">₹${(item.price * item.qty).toLocaleString('en-IN')}</span>
+        </div>
+      `).join('');
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,489 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>House Inventory &amp; Billing Studio — MOHAMMEDI</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#041021',
+        'primary-navy': '#07172D',
+        'secondary-navy': '#102746',
+        'champagne-gold': '#C8A76A',
+        'soft-gold': '#E6D2A7',
+        'warm-ivory': '#F5F0E6',
+        'ivory-white': '#FFFDF8',
+        'primary': '#07172D',
+        'on-primary': '#FFFDF8',
+        'secondary': '#102746',
+        'on-secondary': '#F5F0E6',
+        'surface': '#041021',
+        'on-surface': '#F5F0E6',
+        'surface-navy': '#07172D',
+        'on-surface-navy': '#FFFDF8',
+        'surface-shelf': '#102746',
+        'on-surface-shelf': '#FFFDF8',
+        'surface-ivory': '#F5F0E6',
+        'on-surface-ivory': '#07172D',
+        'surface-card': '#FFFDF8',
+        'on-surface-card': '#07172D',
+        'accent': '#C8A76A',
+        'on-accent': '#041021',
+        'accent-soft': '#E6D2A7',
+        'on-accent-soft': '#07172D',
+        'outline': '#394760',
+        'outline-gold': '#755A25',
+        'outline-ivory': '#CAC6BD',
+        'muted-ivory': '#CAC6BD',
+        'muted-navy': '#515F78',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#2D5A3C',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'arabic': ['"Amiri"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'arabic-accent': ['24px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-md': ['11px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '600' }],
+        'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '1.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Manrope:wght@400;500;600;700&amp;family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- CONTEXTUAL HOUSE STUDIO HEADER -->
+    <header class="bg-surface-navy border-b border-outline-gold sticky top-0 z-40">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="../mohammedi-storefront/MohammediStorefront.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md uppercase text-soft-gold hover:text-ivory-white transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-body-lg">arrow_back</span>
+          <span class="hidden sm:inline">Storefront</span>
+        </a>
+
+        <div class="flex flex-col items-center">
+          <span class="font-display text-headline-md text-ivory-white tracking-widest uppercase leading-none">MOHAMMEDI</span>
+          <span class="font-label text-label-sm text-champagne-gold uppercase mt-1">HOUSE INVENTORY &amp; BILLING STUDIO</span>
+        </div>
+
+        <div class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-sm bg-secondary-navy border border-outline-gold font-label text-label-sm uppercase text-soft-gold">
+          <span class="material-symbols-outlined text-body-md">edit_note</span>
+          <span class="hidden sm:inline">Owner Mode</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- SECTION 1: ADD YOUR OWN ATTAR / PERFUME BOTTLE (DEEP NAVY) -->
+      <section class="bg-surface text-on-surface py-section border-b border-outline-gold">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-lg pb-gutter-md border-b border-outline">
+            <div>
+              <span class="font-label text-label-md uppercase text-champagne-gold">Catalogue Management</span>
+              <h1 class="font-display text-headline-lg-mobile lg:text-headline-lg text-ivory-white">Add Your Own Attar or Perfume Bottle</h1>
+            </div>
+            <span lang="ar" dir="rtl" class="font-arabic text-arabic-accent text-soft-gold">إدارة العطور والفواتير</span>
+          </div>
+
+          <form onsubmit="addNewBottle(event)" class="bg-surface-navy border border-outline-gold rounded-sm p-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+            <div class="lg:col-span-2 flex flex-col items-center gap-gutter-xs">
+              <div class="w-28 h-36 bg-surface border border-outline-gold rounded-sm overflow-hidden flex items-center justify-center">
+                <img id="new-bottle-preview" src="https://lh3.googleusercontent.com/aida/ALJJyrDPlJ3bnWYott9FX22zi6BSmXXvghS11H0GGMv_TEYkiHbpJl8B-bV5pW-hxyV5HNlgXUA8AjM_cBWYEIeLP7VW2jRRr6pVYivG3MTs5TT4vVCHsnR89Q1nKVcffDqxtsyOpvOFwtej6DSwFDHfCqF1H6L6-Muaww55qM5L3EWqBkBMLpUf-XQeE1rqbV1yjwJ94ovAPS4uFcWDoH-zR3l2gk9OVNTblFF55kS9cPZHKnKMitPH69znx45R-10" alt="Bottle preview" class="w-full h-full object-cover">
+              </div>
+              <label for="new-bottle-file" class="cursor-pointer font-label text-label-sm uppercase text-champagne-gold hover:text-soft-gold border border-outline-gold px-2.5 py-1 rounded-sm">
+                Upload Photo
+              </label>
+              <input id="new-bottle-file" type="file" accept="image/*" onchange="previewBottleImage(this)" class="hidden">
+            </div>
+
+            <div class="lg:col-span-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+              <div>
+                <label for="new-name" class="block font-label text-label-sm uppercase text-soft-gold mb-1">Bottle Name</label>
+                <input id="new-name" type="text" required placeholder="e.g. Ruh Al-Khus Reserve" class="w-full bg-surface border border-outline rounded-sm px-3 py-2 font-body text-body-md text-ivory-white placeholder:text-muted-ivory focus:border-champagne-gold focus:ring-0">
+              </div>
+
+              <div>
+                <label for="new-category" class="block font-label text-label-sm uppercase text-soft-gold mb-1">Collection / Type</label>
+                <select id="new-category" class="w-full bg-surface border border-outline rounded-sm px-3 py-2 font-body text-body-md text-ivory-white focus:border-champagne-gold focus:ring-0">
+                  <option value="Pure Attar">Pure Attar</option>
+                  <option value="Eau de Parfum">Eau de Parfum</option>
+                  <option value="Oud Collection">Oud Collection</option>
+                  <option value="Musk Collection">Musk Collection</option>
+                  <option value="Bohra Heritage">Bohra Heritage</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="new-size" class="block font-label text-label-sm uppercase text-soft-gold mb-1">Bottle Size</label>
+                <input id="new-size" type="text" required value="12 ml (1 Tola)" class="w-full bg-surface border border-outline rounded-sm px-3 py-2 font-body text-body-md text-ivory-white focus:border-champagne-gold focus:ring-0">
+              </div>
+
+              <div>
+                <label for="new-price" class="block font-label text-label-sm uppercase text-soft-gold mb-1">Price (₹)</label>
+                <input id="new-price" type="number" required min="1" placeholder="2850" class="w-full bg-surface border border-outline rounded-sm px-3 py-2 font-body text-body-md text-ivory-white tabular-nums focus:border-champagne-gold focus:ring-0">
+              </div>
+
+              <div class="sm:col-span-2 lg:col-span-3">
+                <label for="new-notes" class="block font-label text-label-sm uppercase text-soft-gold mb-1">Olfactory Notes / Description</label>
+                <input id="new-notes" type="text" placeholder="e.g. Aged Vetiver, Taif Rose &amp; Sandalwood" class="w-full bg-surface border border-outline rounded-sm px-3 py-2 font-body text-body-md text-ivory-white placeholder:text-muted-ivory focus:border-champagne-gold focus:ring-0">
+              </div>
+
+              <div class="flex items-end">
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full bg-accent text-on-accent py-2.5 px-gutter-md rounded-sm border border-accent font-label text-label-md uppercase tracking-widest hover:bg-accent-soft transition-colors duration-state-change">
+                  Add Bottle
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- SECTION 2: EDITABLE INVENTORY & CLIENT BILLING STUDIO (WARM IVORY) -->
+      <section class="bg-surface-ivory text-on-surface-ivory py-section border-b border-outline-ivory">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- LEFT: EDITABLE INVENTORY & PRICE LIST (7 COLS) -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div>
+                <span class="font-label text-label-md uppercase text-outline-gold">Live Price &amp; Catalogue Editor</span>
+                <h2 class="font-headline text-headline-md text-primary-navy">Editable Attar &amp; Perfume Inventory</h2>
+              </div>
+              <span id="inv-status" class="font-body text-body-sm text-success">All prices editable inline</span>
+            </div>
+
+            <div id="inventory-list" class="flex flex-col gap-gutter-sm">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- RIGHT: CLIENT BILL & INVOICE GENERATOR (5 COLS) -->
+          <aside class="lg:col-span-5 flex flex-col gap-gutter-md sticky top-24">
+            <div class="bg-surface-card border-2 border-primary-navy rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-outline-ivory pb-gutter-sm">
+                <div>
+                  <span class="font-label text-label-sm uppercase text-outline-gold">Official Tax Invoice</span>
+                  <h2 class="font-headline text-headline-md text-primary-navy">MOHAMMEDI</h2>
+                </div>
+                <div class="text-right">
+                  <span class="font-label text-label-sm uppercase text-muted-navy block">Invoice No.</span>
+                  <span id="inv-number" class="font-title text-body-md text-primary-navy tabular-nums">INV-MOH-2026-0412</span>
+                </div>
+              </div>
+
+              <!-- Editable Customer Details -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                <div>
+                  <label for="bill-client" class="block font-label text-label-sm uppercase text-muted-navy mb-1">Client Name</label>
+                  <input id="bill-client" type="text" value="Murtaza Hakim" oninput="updateInvoicePreview()" class="w-full bg-surface-ivory border border-outline-ivory rounded-sm px-2.5 py-1.5 font-body text-body-sm text-primary-navy focus:border-primary-navy focus:ring-0">
+                </div>
+                <div>
+                  <label for="bill-phone" class="block font-label text-label-sm uppercase text-muted-navy mb-1">WhatsApp / Phone</label>
+                  <input id="bill-phone" type="text" value="+91 98201 44120" oninput="updateInvoicePreview()" class="w-full bg-surface-ivory border border-outline-ivory rounded-sm px-2.5 py-1.5 font-body text-body-sm text-primary-navy tabular-nums focus:border-primary-navy focus:ring-0">
+                </div>
+              </div>
+
+              <!-- Quick Add Item to Bill -->
+              <div class="flex items-center gap-gutter-sm pt-1">
+                <select id="bill-item-select" class="flex-1 bg-surface-ivory border border-outline-ivory rounded-sm px-2.5 py-1.5 font-body text-body-sm text-primary-navy focus:border-primary-navy focus:ring-0">
+                  <!-- Populated by JS -->
+                </select>
+                <button type="button" onclick="addSelectedToBill()" class="bg-primary text-on-primary px-3 py-1.5 rounded-sm font-label text-label-sm uppercase hover:bg-secondary">
+                  + Add
+                </button>
+              </div>
+
+              <!-- Bill Line Items -->
+              <div id="bill-lines" class="flex flex-col gap-gutter-xs border-y border-outline-ivory py-gutter-sm">
+                <!-- Populated by JS -->
+              </div>
+
+              <!-- Discount & Totals -->
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-body text-body-sm text-muted-navy">Subtotal</span>
+                  <span id="bill-subtotal" class="font-title text-body-md text-primary-navy tabular-nums">₹0</span>
+                </div>
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <label for="bill-discount" class="font-body text-body-sm text-muted-navy">Discount (₹)</label>
+                  <input id="bill-discount" type="number" min="0" value="0" oninput="renderBill()" class="w-24 text-right bg-surface-ivory border border-outline-ivory rounded-sm px-2 py-1 font-body text-body-sm text-primary-navy tabular-nums focus:border-primary-navy focus:ring-0">
+                </div>
+                <div class="flex items-center justify-between pt-2 border-t border-outline-ivory">
+                  <span class="font-label text-label-lg uppercase text-primary-navy">Grand Total</span>
+                  <span id="bill-total" class="font-headline text-headline-md text-primary-navy tabular-nums">₹0</span>
+                </div>
+              </div>
+
+              <!-- Share / Copy Actions -->
+              <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+                <button type="button" onclick="copyBillSummary()" class="w-full inline-flex items-center justify-center gap-gutter-xs bg-accent text-on-accent py-2.5 rounded-sm border border-accent font-label text-label-md uppercase tracking-widest hover:bg-accent-soft transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-md">share</span>
+                  <span>Copy Bill for WhatsApp / Client</span>
+                </button>
+                <p id="copy-feedback" class="hidden font-body text-body-sm text-success text-center">
+                  Formatted bill copied to clipboard — ready to paste in WhatsApp or email.
+                </p>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- COMPACT FOOTER -->
+    <footer class="bg-surface text-on-surface py-gutter-lg">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-sm text-muted-ivory">© 2026 MOHAMMEDI — The Attar &amp; Perfume House.</p>
+        <p class="font-label text-label-sm uppercase text-champagne-gold">Use Canvas Export Toolbar for PDF/Figma Output</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="2c3407ecbe82c5f7===../../images/bottle_bohra_majlis.jpg|||95a6f4c7bcf7582c===../../images/bottle_sultan_oud.jpg|||7739cbad372d9a41===../../images/bottle_musk_tahara.jpg|||bc9825412bc7bae3===../../images/bottle_shahi_gulab.jpg|||fc7da0deed5b5e6b===../../images/bottle_edp_velvet_saffron.jpg|||1ac70e2d3782dccd===../../images/bottle_edp_oud_mulk.jpg|||2c3407ecbe82c5f7===../../images/bottle_bohra_majlis.jpg">
+    const defaultInventory = [
+      { id: 1, name: 'Majlis Al-Noor', category: 'Bohra Heritage', size: '12 ml (1 Tola)', price: 2450, notes: 'Saffron, Taif Rose & White Amber', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDPlJ3bnWYott9FX22zi6BSmXXvghS11H0GGMv_TEYkiHbpJl8B-bV5pW-hxyV5HNlgXUA8AjM_cBWYEIeLP7VW2jRRr6pVYivG3MTs5TT4vVCHsnR89Q1nKVcffDqxtsyOpvOFwtej6DSwFDHfCqF1H6L6-Muaww55qM5L3EWqBkBMLpUf-XQeE1rqbV1yjwJ94ovAPS4uFcWDoH-zR3l2gk9OVNTblFF55kS9cPZHKnKMitPH69znx45R-10' },
+      { id: 2, name: 'Sultan Al-Oud', category: 'Oud Collection', size: '12 ml (1 Tola)', price: 4850, notes: 'Cambodian Agarwood & Labdanum', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDQuG8c9Hmav2g-3fQlcHG4w86D4rtWwLFWNIdaIKDpsyx8x-g0641jD57W6o2_jy5l5X6sSMiWOUPArjP7NUJwF3sBukQfQLFZ3phS2GcrDhiQLTiDFUHtCMirL2Ls1tTKqW3qBk-ApC0zHV2MGxezL2VPO2jjujfYa3ecKFFGihNBBCbLYGsCb-kb3TIQdvFBl8P-WER8qH0Fw1nAB7m9510N2W8xDwfBw0P-vfRvfi-o7c0AEg2U-1XV' },
+      { id: 3, name: 'Royal Musk Al-Tahara', category: 'Musk Collection', size: '12 ml (1 Tola)', price: 1650, notes: 'White Lotus, Powdered Musk & Cedar', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCIxwVtNP0lRUVjnGeDQgqJs1PiUKSFZDXItJD2e8LtCxm3ggFkHaECRYHbJIM24IAc7IHB2mzjGZ0kfxS-BdbW8kfzJRtUn_cOSEc8McQLdmouJHghhHGdQD8rZCsFMWv_e-JX2I0dnCT8SDSY-WVmTmtDxix7zHf6Ib-J5rf1_XsjEngI-ZYfq6VS3b6jdqSD5Pqp1lpohB1UYDsI6s0xsWsffCvAPxatqUtolxHeM5x6c-Ts52jp7iDQPQ' },
+      { id: 4, name: 'Shahi Taif Gulab', category: 'Pure Attar', size: '12 ml (1 Tola)', price: 3200, notes: 'Damask Rose Petals & Sandal Base', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDxd_D9Rf0xB5zWEIXo2qSOw2aCIXvrl99uQQ7e9XkWp931AFAuTEiXvlbWlZG7jmFoIzs7xGVEYofZ97zlFuywjQuSqDYZSWG0wywZGgczHJ4RjcCoJFluLhg2bUjC069cSkf9kVEBBgpRwPxcKLTd-8GO9Jpke8BXz9DI7LRjm4huny0n7LFw1ZWgUVVlp-kN42qAfdfPG_5I2Bzj-5BOPBlGmSMy1wmlmQ511mkfGFyd2OTU0GxuPaSm' },
+      { id: 5, name: 'Velvet Saffron EDP', category: 'Eau de Parfum', size: '100 ml Spray', price: 5400, notes: 'Saffron Threads, Suede & Cashmere Wood', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAlb1dNevNGxY4-PQmVXByUnKT3EDvpSykFyv5BEjCNEZdkCiCirMHnR3uOPSz4pTRtSXSNt0pp5F0TtK3FOWidpghw3iTaanzSD_omegrhxuXfC5-f3zeauArOyl75NmyfzWSaL7B-n5l8CAXdASwJ1vU5ac_ZO3gzH0Va0TB6XrnM5xAS1yX1rwbmPqbawFAAZ7jbrgVN6iRc5bIHJohH3rz9hASAqLi_u0VNSb_W6lbHhzNmEN40YA8Q-WMJjKw2pBU' },
+      { id: 6, name: 'Oud Al-Mulk EDP', category: 'Eau de Parfum', size: '100 ml Spray', price: 6100, notes: 'Smoked Agarwood, Pink Pepper & Patchouli', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBhWLD9oglg_SCLr0vJc1fMTJDdqUAgdnzKO4sH1OfxVjKQHg3eBuYuHcodBTfNhT6h4koa3JCQtRfpoVffufUYfS40RhYx4X6GFr2114XzRZ8jXQri4hz73nVmE1wNUfuq8zTwEU5f2lCTVQImlQ8O5vXFuFWyZ1Mnpg9FtZjjKg9t5x7fMIua4CmM1pNnJCYWcaBsUYD7xKYMUDYySoiuJihQ4vu8aAqXDDVlxq34LU6ssK4XozyLTtwj4Q' }
+    ];
+
+    let inventory = [...defaultInventory];
+    try {
+      const saved = localStorage.getItem('mohammedi_inventory');
+      if (saved) inventory = JSON.parse(saved);
+    } catch (e) {}
+
+    let billItems = [
+      { id: 1, name: 'Majlis Al-Noor', size: '12 ml (1 Tola)', price: 2450, qty: 1 },
+      { id: 3, name: 'Royal Musk Al-Tahara', size: '12 ml (1 Tola)', price: 1650, qty: 1 }
+    ];
+
+    let uploadedImageSrc = 'https://lh3.googleusercontent.com/aida/ALJJyrDPlJ3bnWYott9FX22zi6BSmXXvghS11H0GGMv_TEYkiHbpJl8B-bV5pW-hxyV5HNlgXUA8AjM_cBWYEIeLP7VW2jRRr6pVYivG3MTs5TT4vVCHsnR89Q1nKVcffDqxtsyOpvOFwtej6DSwFDHfCqF1H6L6-Muaww55qM5L3EWqBkBMLpUf-XQeE1rqbV1yjwJ94ovAPS4uFcWDoH-zR3l2gk9OVNTblFF55kS9cPZHKnKMitPH69znx45R-10';
+
+    function saveInventory() {
+      try {
+        localStorage.setItem('mohammedi_inventory', JSON.stringify(inventory));
+      } catch (e) {}
+    }
+
+    function previewBottleImage(input) {
+      if (input.files && input.files[0]) {
+        const reader = new FileReader();
+        reader.onload = function (e) {
+          uploadedImageSrc = e.target.result;
+          document.getElementById('new-bottle-preview').src = uploadedImageSrc;
+        };
+        reader.readAsDataURL(input.files[0]);
+      }
+    }
+
+    function addNewBottle(e) {
+      e.preventDefault();
+      const name = document.getElementById('new-name').value.trim();
+      const category = document.getElementById('new-category').value;
+      const size = document.getElementById('new-size').value.trim();
+      const price = parseInt(document.getElementById('new-price').value, 10) || 0;
+      const notes = document.getElementById('new-notes').value.trim() || 'House signature creation';
+      const newItem = { id: Date.now(), name, category, size, price, notes, img: uploadedImageSrc };
+      inventory.unshift(newItem);
+      saveInventory();
+      renderInventory();
+      e.target.reset();
+      document.getElementById('new-size').value = '12 ml (1 Tola)';
+      document.getElementById('inv-status').textContent = `Added "${name}" to inventory`;
+    }
+
+    function updateItemField(id, field, value) {
+      const item = inventory.find(i => i.id === id);
+      if (!item) return;
+      item[field] = field === 'price' ? (parseInt(value, 10) || 0) : value;
+      saveInventory();
+      renderBillSelect();
+      document.getElementById('inv-status').textContent = `Saved changes to "${item.name}"`;
+    }
+
+    function addItemToBill(id) {
+      const item = inventory.find(i => i.id === id);
+      if (!item) return;
+      const existing = billItems.find(b => b.id === id);
+      if (existing) {
+        existing.qty += 1;
+        existing.price = item.price;
+        existing.name = item.name;
+      } else {
+        billItems.push({ id: item.id, name: item.name, size: item.size, price: item.price, qty: 1 });
+      }
+      renderBill();
+    }
+
+    function addSelectedToBill() {
+      const id = parseInt(document.getElementById('bill-item-select').value, 10);
+      addItemToBill(id);
+    }
+
+    function updateBillQty(id, delta) {
+      const idx = billItems.findIndex(b => b.id === id);
+      if (idx === -1) return;
+      billItems[idx].qty += delta;
+      if (billItems[idx].qty <= 0) billItems.splice(idx, 1);
+      renderBill();
+    }
+
+    function renderInventory() {
+      const list = document.getElementById('inventory-list');
+      list.innerHTML = inventory.map(item => `
+        <article class="bg-surface-card border border-outline-ivory rounded-sm p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md flex-1">
+            <img src="${item.img}" alt="${item.name}" class="w-16 h-20 object-cover rounded-sm border border-outline-ivory bg-surface-navy shrink-0" />
+            <div class="flex flex-col gap-1 flex-1">
+              <input type="text" value="${item.name}" onchange="updateItemField(${item.id}, 'name', this.value)" aria-label="Edit bottle name" class="font-headline text-headline-sm text-primary-navy bg-transparent border-b border-transparent hover:border-outline-ivory focus:border-primary-navy focus:ring-0 px-0 py-0.5" />
+              <div class="flex flex-wrap items-center gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-outline-gold">${item.category}</span>
+                <span class="text-outline-ivory">&bull;</span>
+                <input type="text" value="${item.size}" onchange="updateItemField(${item.id}, 'size', this.value)" aria-label="Edit bottle size" class="w-28 font-body text-body-sm text-muted-navy bg-transparent border-b border-transparent hover:border-outline-ivory focus:border-primary-navy focus:ring-0 px-0 py-0" />
+              </div>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <div class="flex items-center border border-outline-ivory rounded-sm bg-surface-ivory px-2 py-1">
+              <span class="font-body text-body-sm text-muted-navy mr-1">₹</span>
+              <input type="number" value="${item.price}" onchange="updateItemField(${item.id}, 'price', this.value)" aria-label="Edit price" class="w-20 font-title text-body-md text-primary-navy tabular-nums bg-transparent border-0 p-0 focus:ring-0" />
+            </div>
+            <button type="button" onclick="addItemToBill(${item.id})" class="bg-primary text-on-primary px-3 py-2 rounded-sm font-label text-label-sm uppercase hover:bg-secondary">
+              + Bill
+            </button>
+          </div>
+        </article>
+      `).join('');
+      renderBillSelect();
+    }
+
+    function renderBillSelect() {
+      const sel = document.getElementById('bill-item-select');
+      sel.innerHTML = inventory.map(item => `<option value="${item.id}">${item.name} (${item.size}) — ₹${item.price}</option>`).join('');
+    }
+
+    function renderBill() {
+      const lines = document.getElementById('bill-lines');
+      if (billItems.length === 0) {
+        lines.innerHTML = '<p class="font-body text-body-sm text-muted-navy py-2">No items on bill yet. Click + Bill on any bottle.</p>';
+      } else {
+        lines.innerHTML = billItems.map(b => `
+          <div class="flex items-center justify-between gap-2 py-1">
+            <div class="flex-1">
+              <p class="font-title text-body-md text-primary-navy">${b.name}</p>
+              <p class="font-body text-body-sm text-muted-navy">${b.size} &times; ${b.qty}</p>
+            </div>
+            <div class="flex items-center gap-1">
+              <button type="button" onclick="updateBillQty(${b.id}, -1)" class="w-6 h-6 border border-outline-ivory rounded-sm text-primary-navy font-label text-label-sm">-</button>
+              <button type="button" onclick="updateBillQty(${b.id}, 1)" class="w-6 h-6 border border-outline-ivory rounded-sm text-primary-navy font-label text-label-sm">+</button>
+            </div>
+            <span class="font-title text-body-md text-primary-navy tabular-nums w-20 text-right">₹${(b.price * b.qty).toLocaleString('en-IN')}</span>
+          </div>
+        `).join('');
+      }
+      const subtotal = billItems.reduce((s, b) => s + b.price * b.qty, 0);
+      const discount = parseInt(document.getElementById('bill-discount').value, 10) || 0;
+      const grandTotal = Math.max(0, subtotal - discount);
+      document.getElementById('bill-subtotal').textContent = '₹' + subtotal.toLocaleString('en-IN');
+      document.getElementById('bill-total').textContent = '₹' + grandTotal.toLocaleString('en-IN');
+    }
+
+    function updateInvoicePreview() {}
+
+    function copyBillSummary() {
+      const client = document.getElementById('bill-client').value;
+      const inv = document.getElementById('inv-number').textContent;
+      const total = document.getElementById('bill-total').textContent;
+      const lines = billItems.map(b => `• ${b.name} (${b.size}) x${b.qty} = ₹${(b.price * b.qty).toLocaleString('en-IN')}`).join('\n');
+      const text = `MOHAMMEDI — The Attar & Perfume House\nInvoice: ${inv}\nClient: ${client}\n\n${lines}\n\nTotal Payable: ${total}\nThank you for choosing MOHAMMEDI.`;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).catch(() => {});
+      }
+      document.getElementById('copy-feedback').classList.remove('hidden');
+    }
+
+    renderInventory();
+    renderBill();
+  </script>
+
+
+</body></html>
