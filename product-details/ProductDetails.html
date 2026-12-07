@@ -600,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <span class="font-label text-label-lg uppercase text-muted-ivory">Subtotal</span>
           <span id="bag-subtotal" class="font-title text-headline-sm text-ivory-white tabular-nums">₹4,100</span>
         </div>
-        <button type="button" class="w-full bg-accent text-on-accent py-3 rounded-sm font-label text-label-lg uppercase tracking-widest hover:bg-accent-soft transition-colors duration-state-change">
+        <button type="button" onclick="window.location.href='../checkout/Checkout.html'" class="w-full bg-accent text-on-accent py-3 rounded-sm font-label text-label-lg uppercase tracking-widest hover:bg-accent-soft transition-colors duration-state-change">
           Proceed to Checkout
         </button>
       </div>
@@ -612,10 +612,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     let currentPrice = 2450;
     let currentQty = 1;
 
-    const bagState = [
-      { name: 'Majlis Al-Noor (12 ml)', price: 2450, qty: 1 },
-      { name: 'Musk Al-Tahara (12 ml)', price: 1650, qty: 1 }
-    ];
+    let bagState = (() => {
+      try {
+        const saved = JSON.parse(localStorage.getItem('mohammedi_shopping_bag') || 'null');
+        if (Array.isArray(saved)) return saved.filter(item => item && typeof item.name === 'string' && Number(item.price) >= 0 && Number(item.qty) > 0);
+      } catch (e) {}
+      return [
+        { name: 'Majlis Al-Noor (12 ml)', price: 2450, qty: 1 },
+        { name: 'Musk Al-Tahara (12 ml)', price: 1650, qty: 1 }
+      ];
+    })();
 
     function selectGalleryImage(src, alt, btn) {
       const mainImg = document.getElementById('main-product-image');
@@ -679,8 +685,28 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       } else {
         bagState.push({ name, price, qty });
       }
+      saveBag();
       renderBag();
       toggleBag(true);
+    }
+
+    function saveBag() {
+      try { localStorage.setItem('mohammedi_shopping_bag', JSON.stringify(bagState)); } catch (e) {}
+    }
+
+    function changeBagQty(index, delta) {
+      if (!bagState[index]) return;
+      bagState[index].qty += delta;
+      if (bagState[index].qty <= 0) bagState.splice(index, 1);
+      saveBag();
+      renderBag();
+    }
+
+    function removeFromBag(index) {
+      if (!bagState[index]) return;
+      bagState.splice(index, 1);
+      saveBag();
+      renderBag();
     }
 
     function renderBag() {
@@ -689,18 +715,34 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const subtotalEl = document.getElementById('bag-subtotal');
       const totalQty = bagState.reduce((sum, item) => sum + item.qty, 0);
       const totalAmt = bagState.reduce((sum, item) => sum + item.price * item.qty, 0);
-      countEl.textContent = String(totalQty);
-      subtotalEl.textContent = '₹' + totalAmt.toLocaleString('en-IN');
-      itemsEl.innerHTML = bagState.map(item => `
-        <div class="flex items-center justify-between border-b border-outline pb-3">
-          <div>
-            <p class="font-headline text-title-md text-ivory-white">${item.name}</p>
-            <p class="font-body text-body-sm text-muted-ivory">Qty: ${item.qty}</p>
+      if (countEl) countEl.textContent = String(totalQty);
+      if (subtotalEl) subtotalEl.textContent = '₹' + totalAmt.toLocaleString('en-IN');
+      if (!itemsEl) return;
+      if (!bagState.length) {
+        itemsEl.innerHTML = '<p class="py-8 text-center font-body text-body-md text-muted-ivory">Your bag is empty. Explore the fragrance library to add an attar.</p>';
+        return;
+      }
+      itemsEl.innerHTML = bagState.map((item, index) => `
+        <div class="flex flex-col gap-3 border-b border-outline pb-4">
+          <div class="flex items-start justify-between gap-3">
+            <div class="min-w-0">
+              <p class="font-headline text-title-md text-ivory-white">${item.name}</p>
+              <p class="font-body text-body-sm text-muted-ivory">₹${item.price.toLocaleString('en-IN')} each</p>
+            </div>
+            <span class="shrink-0 font-title text-body-md text-soft-gold tabular-nums">₹${(item.price * item.qty).toLocaleString('en-IN')}</span>
           </div>
-          <span class="font-title text-body-md text-soft-gold tabular-nums">₹${(item.price * item.qty).toLocaleString('en-IN')}</span>
+          <div class="flex items-center justify-between gap-3">
+            <div class="inline-flex items-center border border-outline rounded-sm">
+              <button type="button" onclick="changeBagQty(${index}, -1)" aria-label="Decrease quantity" class="px-3 py-1 text-soft-gold hover:bg-secondary-navy">−</button>
+              <span class="min-w-8 text-center text-ivory-white">${item.qty}</span>
+              <button type="button" onclick="changeBagQty(${index}, 1)" aria-label="Increase quantity" class="px-3 py-1 text-soft-gold hover:bg-secondary-navy">+</button>
+            </div>
+            <button type="button" onclick="removeFromBag(${index})" class="font-label text-label-sm uppercase tracking-wider text-soft-gold underline underline-offset-4 hover:text-ivory-white">Remove</button>
+          </div>
         </div>
       `).join('');
     }
+      document.addEventListener('DOMContentLoaded', renderBag);
   </script>
 
 
